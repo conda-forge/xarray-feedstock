@@ -21,8 +21,9 @@ build:
 requirements:
   host:
     - python ${{ python_min }}.*
-    - setuptools >=77.0.3
-    - setuptools-scm >=8
+    - setuptools >=80
+    - setuptools-scm >=10
+    - vcs_versioning
     - pip
   run:
     - python >=${{ python_min }}
