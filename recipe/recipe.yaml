@@ -3,6 +3,7 @@ schema_version: 1
 context:
   name: xarray
   version: "2026.12.0"
+  python_min: "3.12"
 
 package:
   name: ${{ name|lower }}
