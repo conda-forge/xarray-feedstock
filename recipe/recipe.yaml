@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: xarray
-  version: "2026.9.0"
+  version: "2026.12.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/xarray-${{ version }}.tar.gz
-  sha256: 6abc69694c22fa1f0fb2f357ff4e41d88beb4477ed71091f944b7dbf67ed54fe
+  sha256: 1daa1b3e66faf64499048192d11c5e636e76c20ffa396ff25d9cad93232a3e89
 
 build:
   number: 0
