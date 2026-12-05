@@ -2,7 +2,8 @@ schema_version: 1
 
 context:
   name: xarray
-  version: "2026.9.0"
+  version: "2026.12.0"
+  python_min: "3.12"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/xarray-${{ version }}.tar.gz
-  sha256: 6abc69694c22fa1f0fb2f357ff4e41d88beb4477ed71091f944b7dbf67ed54fe
+  sha256: 1daa1b3e66faf64499048192d11c5e636e76c20ffa396ff25d9cad93232a3e89
 
 build:
   number: 0
@@ -20,39 +21,40 @@ build:
 requirements:
   host:
     - python ${{ python_min }}.*
-    - setuptools >=77.0.3
-    - setuptools-scm >=8
+    - setuptools >=80
+    - setuptools-scm >=10
+    - vcs_versioning
     - pip
   run:
     - python >=${{ python_min }}
-    - numpy >=1.26
-    - packaging >=24.2
-    - pandas >=2.2
+    - numpy >=2.2
+    - packaging >=25.0
+    - pandas >=2.3
   run_constraints:
-    - bottleneck >=1.4
-    - cartopy >=0.24
+    - bottleneck >=1.6
+    - cartopy >=0.25
     - cftime >=1.6
     # dask[complete]
-    - dask-core >=2024.6
-    - distributed >=2024.6
+    - dask-core >=2025.9
+    - distributed >=2025.9
     - flox >=0.10
     # h5netcdf[h5py]
     - h5netcdf >=1.8.0
-    - h5py >=3.11
+    - h5py >=3.14
     - hdf5 >=1.14
-    - iris >=3.9
+    - iris >=3.13
     - matplotlib-base >=3.10
     - nc-time-axis >=1.4
-    - netcdf4 >=1.6.0
+    - netcdf4 >=1.7.0
     - numba >=0.62
     - numbagg >=0.9,!=0.9.5
-    - pint >=0.24
+    - pint >=0.25
     - pydap >=3.5.0
-    - scipy >=1.15
+    - scipy >=1.16
     - seaborn-base >=0.13
-    - sparse >=0.15
-    - toolz >=0.12
-    - zarr >=3.0
+    - sparse >=0.17
+    - toolz >=1.0
+    - zarr >=3.1
 
 tests:
   - python:
